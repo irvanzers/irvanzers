@@ -16,46 +16,47 @@ Here are some ideas to get you started:
 <div align="center">
   <h1>🏔️ irvanzers</h1>
   <p><b>Fullstack Developer / AI Engineer / Designer / Video Editor</b></p>
+  <img src="https://komarev.com" alt="Profile Views" />
 </div>
 
 ---
 
 ### 💻 Languages
 <p>
-  <img src="https://githubusercontent.com" width="40" height="40" alt="JavaScript" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="PHP" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
 ### ⚙️ Frameworks
 <p>
-  <img src="https://githubusercontent.com" width="40" height="40" alt="CodeIgniter" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Laravel" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="NestJS" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
 </p>
 
 ### 🗄️ Databases
 <p>
-  <img src="https://githubusercontent.com" width="40" height="40" alt="MySQL" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Oracle" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="PostgreSQL" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="MariaDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle_Integrated-F80000?style=for-the-badge" alt="Oracle Integrated" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
 </p>
 
 ### 🎨 Design & Video Editing
 <p>
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Photoshop" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Illustrator" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="Premiere Pro" />
-  <img src="https://githubusercontent.com" width="40" height="40" alt="After Effects" />
-  <b>• CapCut</b>
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge" alt="Illustrator" />
+  <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge" alt="Premiere Pro" />
+  <img src="https://img.shields.io/badge/Adobe_After_Effects-9999FF?style=for-the-badge" alt="After Effects" />
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge" alt="CapCut" />
 </p>
 
 ### 🤖 AI & Tools
-<ul>
-  <li><b>Claude</b></li>
-  <li><b>Gemini</b></li>
-  <li><b>ChatGPT</b></li>
-  <li><b>Hugging Face</b></li>
-</ul>
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</p>
 
