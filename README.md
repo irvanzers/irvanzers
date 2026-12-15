@@ -71,7 +71,7 @@ Here are some ideas to get you started:
 </div -->
 <img src="./assets/divider.svg" width="100%" />
 
-![Runner Game](./assets/runner-vanz.svg)
+<!-- ![Runner Game](./assets/runner-vanz.svg) -->
 
 <img src="./assets/runner-vanz.svg" alt="Runner Game" width="100%" />
 
