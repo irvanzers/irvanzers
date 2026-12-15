@@ -9,7 +9,7 @@
       fill: #535353;
     }
     
-    /* Dino, Kaktus, Tanah, dan Skor menghilang saat teks muncul */
+    /* Seluruh Elemen Game (Dino, Kaktus, Awan, Tanah, Skor) menghilang saat teks muncul */
     .game-scene {
       animation: hideGame 8.5s infinite linear;
     }
@@ -57,136 +57,125 @@
       41%, 100% { transform: translateX(-50px); }
     }
 
-    /* Animasi Awan Kontinu */
-    .cloud-1 { animation: cloudLoop1 8.5s infinite linear; }
-    @keyframes cloudLoop1 {
-      0% { transform: translateX(850px); }
-      100% { transform: translateX(-120px); }
+    /* Animasi Awan Beragam Kecepatan (Tidak menumpuk di sisi kiri) */
+    .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
+    @keyframes cloudMove1 {
+      0% { transform: translateX(780px); }
+      41%, 100% { transform: translateX(-160px); }
     }
 
-    .cloud-2 { animation: cloudLoop2 8.5s infinite linear; }
-    @keyframes cloudLoop2 {
-      0% { transform: translateX(680px); }
-      100% { transform: translateX(-290px); }
+    .cloud-2 { animation: cloudMove2 8.5s infinite linear; }
+    @keyframes cloudMove2 {
+      0% { transform: translateX(560px); }
+      41%, 100% { transform: translateX(-220px); }
     }
 
-    .cloud-3 { animation: cloudLoop3 8.5s infinite linear; }
-    @keyframes cloudLoop3 {
-      0% { transform: translateX(500px); }
-      100% { transform: translateX(-470px); }
+    .cloud-3 { animation: cloudMove3 8.5s infinite linear; }
+    @keyframes cloudMove3 {
+      0% { transform: translateX(920px); }
+      41%, 100% { transform: translateX(-120px); }
     }
 
-    .cloud-4 { animation: cloudLoop4 8.5s infinite linear; }
-    @keyframes cloudLoop4 {
-      0% { transform: translateX(310px); }
-      100% { transform: translateX(-660px); }
+    .cloud-4 { animation: cloudMove4 8.5s infinite linear; }
+    @keyframes cloudMove4 {
+      0% { transform: translateX(340px); }
+      41%, 100% { transform: translateX(-260px); }
     }
 
-    .cloud-5 { animation: cloudLoop5 8.5s infinite linear; }
-    @keyframes cloudLoop5 {
-      0% { transform: translateX(120px); }
-      100% { transform: translateX(-850px); }
-    }
-
-    .cloud-6 { animation: cloudLoop6 8.5s infinite linear; }
-    @keyframes cloudLoop6 {
-      0% { transform: translateX(1060px); }
-      100% { transform: translateX(90px); }
-    }
-
-    .cloud-7 { animation: cloudLoop7 8.5s infinite linear; }
-    @keyframes cloudLoop7 {
-      0% { transform: translateX(1260px); }
-      100% { transform: translateX(290px); }
-    }
-
-    .cloud-8 { animation: cloudLoop8 8.5s infinite linear; }
-    @keyframes cloudLoop8 {
-      0% { transform: translateX(1460px); }
-      100% { transform: translateX(490px); }
+    .cloud-5 { animation: cloudMove5 8.5s infinite linear; }
+    @keyframes cloudMove5 {
+      0% { transform: translateX(150px); }
+      41%, 100% { transform: translateX(-340px); }
     }
   </style>
 
   <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Grup Awan Kontinu -->
-  <g class="clouds-layer">
-    <g class="cloud-1" fill="#9e9e9e" opacity="0.4">
+  <!-- Teks 8-Bit Pixel Art Full Selayar (Padding Atas 5% = 7.5px, Bawah 5% = 7.5px) -->
+  <g class="win-pixel-text" transform="translate(8, 7.5) scale(9.56, 22.5)">
+    <!-- Y -->
+    <path d="M0,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
+    <!-- E -->
+    <path d="M4,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
+    <!-- A -->
+    <path d="M8,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M9,1 v1 h1 v-1 z"/>
+    <!-- H -->
+    <path d="M12,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
+    <!-- A -->
+    <path d="M16,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M17,1 v1 h1 v-1 z"/>
+    <!-- H -->
+    <path d="M20,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
+    <!-- A -->
+    <path d="M24,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M25,1 v1 h1 v-1 z"/>
+    <!-- , -->
+    <path d="M28,4 h1 v2 h-1 z"/>
+
+    <!-- Y -->
+    <path d="M32,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
+    <!-- O -->
+    <path d="M36,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M37,1 v3 h1 v-3 z"/>
+    <!-- U -->
+    <path d="M40,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
+
+    <!-- F -->
+    <path d="M46,0 h3 v1 h-2 v1 h2 v1 h-2 v2 h-1 z"/>
+    <!-- O -->
+    <path d="M50,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M51,1 v3 h1 v-3 z"/>
+    <!-- U -->
+    <path d="M54,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
+    <!-- N -->
+    <path d="M58,0 h1 v1 h1 v1 h1 v-2 h1 v5 h-1 v-2 h-1 v-1 h-1 v3 h-1 z"/>
+    <!-- D -->
+    <path d="M63,0 h2 v1 h1 v3 h-1 v1 h-2 z M64,1 v3 h1 v-3 z"/>
+
+    <!-- M -->
+    <path d="M69,0 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v5 h-1 v-3 h-1 v1 h-1 v-1 h-1 v3 h-1 z"/>
+    <!-- E -->
+    <path d="M75,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
+    <!-- ! -->
+    <path d="M79,0 h1 v3 h-1 z M79,4 h1 v1 h-1 z"/>
+    <!-- ! -->
+    <path d="M81,0 h1 v3 h-1 z M81,4 h1 v1 h-1 z"/>
+  </g>
+
+  <!-- Grup Dunia Game (Semua elemen di dalam sini ikut hilang saat teks muncul) -->
+  <g class="game-scene">
+    <text x="640" y="28" class="score">HI 00999  00420</text>
+
+    <!-- Awan 1: Pixel Besar Bertingkat -->
+    <g class="cloud-1" fill="#9e9e9e" opacity="0.45">
       <rect x="0" y="34" width="64" height="8"/>
       <rect x="8" y="26" width="44" height="8"/>
       <rect x="18" y="18" width="22" height="8"/>
     </g>
 
-    <g class="cloud-2" fill="#9e9e9e" opacity="0.32">
-      <rect x="0" y="54" width="76" height="6"/>
-      <rect x="14" y="48" width="46" height="6"/>
+    <!-- Awan 2: Pixel Panjang Tipis -->
+    <g class="cloud-2" fill="#9e9e9e" opacity="0.35">
+      <rect x="0" y="52" width="76" height="6"/>
+      <rect x="14" y="46" width="46" height="6"/>
     </g>
 
-    <g class="cloud-3" fill="#9e9e9e" opacity="0.45">
+    <!-- Awan 3: Pixel Kecil Gembul -->
+    <g class="cloud-3" fill="#9e9e9e" opacity="0.5">
       <rect x="0" y="24" width="32" height="8"/>
       <rect x="6" y="18" width="18" height="6"/>
     </g>
 
-    <g class="cloud-4" fill="#9e9e9e" opacity="0.35">
+    <!-- Awan 4: Pixel Kembar -->
+    <g class="cloud-4" fill="#9e9e9e" opacity="0.4">
       <rect x="0" y="44" width="54" height="8"/>
       <rect x="6" y="38" width="16" height="6"/>
       <rect x="28" y="36" width="20" height="8"/>
     </g>
 
+    <!-- Awan 5: Pixel Mini Tinggi -->
     <g class="cloud-5" fill="#9e9e9e" opacity="0.3">
       <rect x="0" y="16" width="28" height="6"/>
       <rect x="6" y="12" width="14" height="4"/>
     </g>
 
-    <g class="cloud-6" fill="#9e9e9e" opacity="0.4">
-      <rect x="0" y="30" width="64" height="8"/>
-      <rect x="8" y="22" width="44" height="8"/>
-      <rect x="18" y="14" width="22" height="8"/>
-    </g>
-
-    <g class="cloud-7" fill="#9e9e9e" opacity="0.35">
-      <rect x="0" y="50" width="54" height="8"/>
-      <rect x="6" y="44" width="16" height="6"/>
-      <rect x="28" y="42" width="20" height="8"/>
-    </g>
-
-    <g class="cloud-8" fill="#9e9e9e" opacity="0.42">
-      <rect x="0" y="22" width="32" height="8"/>
-      <rect x="6" y="16" width="18" height="6"/>
-    </g>
-  </g>
-
-  <!-- Teks 8-Bit Pixel Art Full Selayar (Padding Atas dan Bawah 5%) -->
-  <g class="win-pixel-text" transform="translate(8, 7.5) scale(9.56, 22.5)">
-    <path d="M0,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <path d="M4,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <path d="M8,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M9,1 v1 h1 v-1 z"/>
-    <path d="M12,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <path d="M16,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M17,1 v1 h1 v-1 z"/>
-    <path d="M20,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <path d="M24,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M25,1 v1 h1 v-1 z"/>
-    <path d="M28,4 h1 v2 h-1 z"/>
-
-    <path d="M32,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <path d="M36,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M37,1 v3 h1 v-3 z"/>
-    <path d="M40,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
-
-    <path d="M46,0 h3 v1 h-2 v1 h2 v1 h-2 v2 h-1 z"/>
-    <path d="M50,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M51,1 v3 h1 v-3 z"/>
-    <path d="M54,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
-    <path d="M58,0 h1 v1 h1 v1 h1 v-2 h1 v5 h-1 v-2 h-1 v-1 h-1 v3 h-1 z"/>
-    <path d="M63,0 h2 v1 h1 v3 h-1 v1 h-2 z M64,1 v3 h1 v-3 z"/>
-
-    <path d="M69,0 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v5 h-1 v-3 h-1 v1 h-1 v-1 h-1 v3 h-1 z"/>
-    <path d="M75,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <path d="M79,0 h1 v3 h-1 z M79,4 h1 v1 h-1 z"/>
-    <path d="M81,0 h1 v3 h-1 z M81,4 h1 v1 h-1 z"/>
-  </g>
-
-  <!-- Grup Dunia Game -->
-  <g class="game-scene">
-    <text x="640" y="28" class="score">HI 00999  00420</text>
+    <!-- Garis Tanah -->
     <line x1="0" y1="125" x2="800" y2="125" class="ground"/>
 
     <!-- Karakter Dino -->
