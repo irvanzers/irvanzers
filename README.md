@@ -17,7 +17,7 @@ Here are some ideas to get you started:
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=irvanzers&fontSize=70&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Editor&descAlignY=58" width="100%" />
 </div>
 
-<img src="./divider.svg" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ### 💻 Languages
 <p>
@@ -69,11 +69,11 @@ Here are some ideas to get you started:
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=irvanzers&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irvanzers&layout=compact&langs_count=8&theme=tokyonight&include_all_commits=true&count_private=true" />
 </div -->
-<img src="./divider.svg" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ![Runner Game](./assets/runner-vanz.svg)
 
-<img src="./divider.svg" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=irvanzers&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
