@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 
 <div align="center">
-  <!-- Banner Pegunungan dengan Judul & Subtitle (Menggunakan Capsule Render) -->
+  <!-- Banner Header dengan Teks & Subtitle -->
   <img src="https://vercel.app" width="100%" alt="irvanzers banner" />
 
   <!-- Total Profile Views -->
@@ -29,9 +29,7 @@ Here are some ideas to get you started:
 
 #### 💻 Languages
 <p>
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="PHP" />
-  <img src="https://shields.io" alt="Python" />
+  <img src="https://skillicons.dev" alt="Languages" />
 </p>
 
 #### ⚙️ Frameworks
@@ -51,6 +49,8 @@ Here are some ideas to get you started:
 
 #### 🎨 Design & Video Editing
 <p>
+  <img src="https://skillicons.dev" alt="Adobe Creative Cloud" />
+  <br />
   <img src="https://shields.io" alt="Photoshop" />
   <img src="https://shields.io" alt="Illustrator" />
   <img src="https://shields.io" alt="Premiere Pro" />
@@ -65,3 +65,4 @@ Here are some ideas to get you started:
   <img src="https://shields.io" alt="ChatGPT" />
   <img src="https://shields.io" alt="Hugging Face" />
 </p>
+
