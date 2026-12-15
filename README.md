@@ -71,7 +71,7 @@ Here are some ideas to get you started:
 </div -->
 ---
 
-![Runner Game](https://githubusercontent.com)
+![Runner Game](./runner.svg)
 
 ---
 
