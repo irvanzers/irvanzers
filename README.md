@@ -61,9 +61,9 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 </p>
 
-### 📊 Statistik GitHub
+<!-- ### 📊 Statistik GitHub
 
-<!-- div align="center">
+<div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=irvanzers&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irvanzers&layout=compact&langs_count=8&theme=tokyonight&include_all_commits=true&count_private=true" />
 </div -->
