@@ -19,7 +19,7 @@
       100% { opacity: 1; }
     }
 
-    /* Teks Pixel 8-bit dengan Padding 15% Kanan, Kiri, Atas, dan Bawah */
+    /* Teks Pixel 8-bit dengan Padding Kiri/Kanan 15% dan Atas/Bawah 23% */
     .win-pixel-text {
       opacity: 0;
       animation: showWinBlink 8.5s infinite linear;
@@ -57,9 +57,7 @@
       41%, 100% { transform: translateX(-50px); }
     }
 
-    /* Pergerakan Awan Beragam (Kecepatan berbeda + efek mengambang naik-turun) */
-    
-    /* Awan 1: Lambat + mengambang pelan (jauh di latar belakang) */
+    /* Pergerakan Awan Beragam (Parallax + Efek Mengambang) */
     .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
     @keyframes cloudMove1 {
       0% { transform: translate(760px, 0px); }
@@ -67,14 +65,12 @@
       41%, 100% { transform: translate(400px, 0px); }
     }
 
-    /* Awan 2: Cepat + mendatar (dekat di latar depan) */
     .cloud-2 { animation: cloudMove2 8.5s infinite linear; }
     @keyframes cloudMove2 {
       0% { transform: translate(840px, 0px); }
       41%, 100% { transform: translate(-180px, 0px); }
     }
 
-    /* Awan 3: Kecepatan sedang + bergelombang ringan */
     .cloud-3 { animation: cloudMove3 8.5s infinite ease-in-out; }
     @keyframes cloudMove3 {
       0% { transform: translate(540px, 0px); }
@@ -83,14 +79,12 @@
       41%, 100% { transform: translate(-120px, 0px); }
     }
 
-    /* Awan 4: Sangat cepat + melesat dari tengah ke kiri */
     .cloud-4 { animation: cloudMove4 8.5s infinite linear; }
     @keyframes cloudMove4 {
       0% { transform: translate(620px, 0px); }
       41%, 100% { transform: translate(-320px, 0px); }
     }
 
-    /* Awan 5: Super lambat di ketinggian (hampir diam tertiup angin sepoi) */
     .cloud-5 { animation: cloudMove5 8.5s infinite linear; }
     @keyframes cloudMove5 {
       0% { transform: translate(260px, 0px); }
@@ -98,7 +92,6 @@
       41%, 100% { transform: translate(120px, 0px); }
     }
 
-    /* Awan 6: Kecepatan sedang-cepat masuk belakangan */
     .cloud-6 { animation: cloudMove6 8.5s infinite linear; }
     @keyframes cloudMove6 {
       0% { transform: translate(980px, 0px); }
@@ -110,31 +103,46 @@
   <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Teks 8-Bit Pixel Art (Padding Kiri/Kanan 15% = 120px, Atas/Bawah 15% = 22.5px) -->
-  <g class="win-pixel-text" transform="translate(120, 22.5) scale(6.83, 17.5)">
-    <path d="M0,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
+  <!-- Teks 8-Bit Pixel Art: "HEEY, YOU FOUND ME !!" (Padding Kiri/Kanan 15% = 120px, Atas/Bawah 23% = 34.5px) -->
+  <g class="win-pixel-text" transform="translate(120, 34.5) scale(7.89, 13.5)">
+    <!-- H -->
+    <path d="M0,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
+    <!-- E -->
     <path d="M4,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <path d="M8,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M9,1 v1 h1 v-1 z"/>
-    <path d="M12,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <path d="M16,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M17,1 v1 h1 v-1 z"/>
-    <path d="M20,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <path d="M24,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M25,1 v1 h1 v-1 z"/>
-    <path d="M28,4 h1 v2 h-1 z"/>
+    <!-- E -->
+    <path d="M8,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
+    <!-- Y -->
+    <path d="M12,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
+    <!-- , -->
+    <path d="M16,4 h1 v2 h-1 z"/>
 
-    <path d="M32,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <path d="M36,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M37,1 v3 h1 v-3 z"/>
-    <path d="M40,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
+    <!-- Y -->
+    <path d="M20,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
+    <!-- O -->
+    <path d="M24,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M25,1 v3 h1 v-3 z"/>
+    <!-- U -->
+    <path d="M28,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
 
-    <path d="M46,0 h3 v1 h-2 v1 h2 v1 h-2 v2 h-1 z"/>
-    <path d="M50,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M51,1 v3 h1 v-3 z"/>
-    <path d="M54,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
-    <path d="M58,0 h1 v1 h1 v1 h1 v-2 h1 v5 h-1 v-2 h-1 v-1 h-1 v3 h-1 z"/>
-    <path d="M63,0 h2 v1 h1 v3 h-1 v1 h-2 z M64,1 v3 h1 v-3 z"/>
+    <!-- F -->
+    <path d="M34,0 h3 v1 h-2 v1 h2 v1 h-2 v2 h-1 z"/>
+    <!-- O -->
+    <path d="M38,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M39,1 v3 h1 v-3 z"/>
+    <!-- U -->
+    <path d="M42,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
+    <!-- N -->
+    <path d="M46,0 h1 v1 h1 v1 h1 v-2 h1 v5 h-1 v-2 h-1 v-1 h-1 v3 h-1 z"/>
+    <!-- D -->
+    <path d="M51,0 h2 v1 h1 v3 h-1 v1 h-2 z M52,1 v3 h1 v-3 z"/>
 
-    <path d="M69,0 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v5 h-1 v-3 h-1 v1 h-1 v-1 h-1 v3 h-1 z"/>
-    <path d="M75,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <path d="M79,0 h1 v3 h-1 z M79,4 h1 v1 h-1 z"/>
-    <path d="M81,0 h1 v3 h-1 z M81,4 h1 v1 h-1 z"/>
+    <!-- M -->
+    <path d="M57,0 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v5 h-1 v-3 h-1 v1 h-1 v-1 h-1 v3 h-1 z"/>
+    <!-- E -->
+    <path d="M63,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
+
+    <!-- ! -->
+    <path d="M68,0 h1 v3 h-1 z M68,4 h1 v1 h-1 z"/>
+    <!-- ! -->
+    <path d="M70,0 h1 v3 h-1 z M70,4 h1 v1 h-1 z"/>
   </g>
 
   <!-- Grup Dunia Game -->
