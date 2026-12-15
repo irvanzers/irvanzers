@@ -19,7 +19,7 @@
       100% { opacity: 1; }
     }
 
-    /* Teks Pixel 8-bit Full Selayar dengan Padding Atas dan Bawah 5% */
+    /* Teks Pixel 8-bit dengan Padding 15% Kanan, Kiri, Atas, dan Bawah */
     .win-pixel-text {
       opacity: 0;
       animation: showWinBlink 8.5s infinite linear;
@@ -57,7 +57,7 @@
       41%, 100% { transform: translateX(-50px); }
     }
 
-    /* Animasi Awan Beragam Kecepatan (Tidak menumpuk di sisi kiri) */
+    /* Animasi Awan Beragam Kecepatan */
     .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
     @keyframes cloudMove1 {
       0% { transform: translateX(780px); }
@@ -92,8 +92,8 @@
   <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Teks 8-Bit Pixel Art Full Selayar (Padding Atas 5% = 7.5px, Bawah 5% = 7.5px) -->
-  <g class="win-pixel-text" transform="translate(8, 7.5) scale(9.56, 22.5)">
+  <!-- Teks 8-Bit Pixel Art (Padding Kiri/Kanan 15% = 120px, Atas/Bawah 15% = 22.5px) -->
+  <g class="win-pixel-text" transform="translate(120, 22.5) scale(6.83, 17.5)">
     <!-- Y -->
     <path d="M0,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
     <!-- E -->
