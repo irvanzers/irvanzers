@@ -57,39 +57,43 @@
       41%, 100% { transform: translateX(-50px); }
     }
 
-    /* Animasi Awan Beragam Kecepatan */
+    /* Animasi Awan: Jarak tempuh merata agar tidak menumpuk di sisi kiri */
     .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
     @keyframes cloudMove1 {
-      0% { transform: translateX(820px); }
-      41%, 100% { transform: translateX(-120px); }
+      0% { transform: translateX(780px); }
+      41%, 100% { transform: translateX(-160px); }
     }
+
     .cloud-2 { animation: cloudMove2 8.5s infinite linear; }
     @keyframes cloudMove2 {
-      0% { transform: translateX(520px); }
-      41%, 100% { transform: translateX(-150px); }
+      0% { transform: translateX(560px); }
+      41%, 100% { transform: translateX(-220px); }
     }
+
     .cloud-3 { animation: cloudMove3 8.5s infinite linear; }
     @keyframes cloudMove3 {
-      0% { transform: translateX(980px); }
-      41%, 100% { transform: translateX(-80px); }
+      0% { transform: translateX(920px); }
+      41%, 100% { transform: translateX(-120px); }
     }
+
     .cloud-4 { animation: cloudMove4 8.5s infinite linear; }
     @keyframes cloudMove4 {
-      0% { transform: translateX(300px); }
-      41%, 100% { transform: translateX(-100px); }
+      0% { transform: translateX(340px); }
+      41%, 100% { transform: translateX(-260px); }
     }
+
     .cloud-5 { animation: cloudMove5 8.5s infinite linear; }
     @keyframes cloudMove5 {
-      0% { transform: translateX(680px); }
-      41%, 100% { transform: translateX(-120px); }
+      0% { transform: translateX(150px); }
+      41%, 100% { transform: translateX(-340px); }
     }
   </style>
 
   <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Teks 8-Bit Pixel Art Asli: "YEAHAHA, YOU FOUND ME!!" (Full Layar) -->
-  <g class="win-pixel-text" transform="translate(15, 45) scale(6.3, 12)">
+  <!-- Teks 8-Bit Pixel Art Full Selayar (Lebar 784px, Tinggi 130px) -->
+  <g class="win-pixel-text" transform="translate(8, 10) scale(9.56, 21.6)">
     <!-- Y -->
     <path d="M0,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
     <!-- E -->
