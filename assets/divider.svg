@@ -1,0 +1,45 @@
+<svg width="800" height="8" viewBox="0 0 800 8" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradien Warna Acak / Dinamis -->
+    <linearGradient id="randomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1744">
+        <animate attributeName="stop-color" values="#FF1744;#00E676;#00B0FF;#D500F9;#FFEA00;#FF1744" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#FF9100;#76FF03;#F50057;#2979FF;#00E5FF" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#D500F9">
+        <animate attributeName="stop-color" values="#D500F9;#FFEA00;#FF1744;#00E676;#00B0FF;#D500F9" dur="5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .bg-line {
+      fill: #424242;
+      opacity: 0.35;
+    }
+
+    /* Animasi Loading dari Tengah Melebar ke Kiri dan Kanan (0% -> 100%) */
+    .loading-bar {
+      fill: url(#randomGrad);
+      transform-origin: 400px 4px;
+      animation: centerExpand 3s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    }
+
+    @keyframes centerExpand {
+      0% {
+        transform: scaleX(0);
+      }
+      100% {
+        transform: scaleX(1);
+      }
+    }
+  </style>
+
+  <!-- Latar Garis Abu-abu (100% lebar) -->
+  <rect x="0" y="2" width="800" height="4" rx="2" class="bg-line" />
+
+  <!-- Garis Loading Berwarna (Tumbuh dari tengah x=400 ke kiri & kanan) -->
+  <rect x="0" y="2" width="800" height="4" rx="2" class="loading-bar" />
+</svg>
