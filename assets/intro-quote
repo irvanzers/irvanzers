@@ -1,0 +1,71 @@
+<svg viewBox="0 0 800 135" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background kalem bernuansa slate-indigo gelap lembut -->
+    <linearGradient id="calmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2430"/>
+      <stop offset="50%" stop-color="#232B38"/>
+      <stop offset="100%" stop-color="#1B222C"/>
+    </linearGradient>
+
+    <!-- Aksen garis kiri lembut -->
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#64B5F6"/>
+      <stop offset="100%" stop-color="#9575CD"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .card {
+      fill: url(#calmBg);
+      stroke: #323D4D;
+      stroke-width: 1.5;
+    }
+    .quote-mark {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 64px;
+      font-weight: bold;
+      fill: #64B5F6;
+      opacity: 0.25;
+    }
+    .quote-text {
+      font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+      font-style: italic;
+      font-size: 16px;
+      fill: #E2E8F0;
+      letter-spacing: 0.3px;
+    }
+    .quote-highlight {
+      fill: #90CAF9;
+      font-weight: bold;
+    }
+    .quote-author {
+      font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+      font-style: italic;
+      font-size: 14px;
+      font-weight: 600;
+      fill: #94A3B8;
+      letter-spacing: 0.8px;
+    }
+  </style>
+
+  <!-- Card Background Kalem -->
+  <rect x="2" y="2" width="796" height="131" rx="14" class="card"/>
+
+  <!-- Garis Aksen Kiri -->
+  <rect x="24" y="26" width="4" height="83" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Tanda Kutip Dekoratif -->
+  <text x="40" y="68" class="quote-mark">“</text>
+  <text x="735" y="122" class="quote-mark">”</text>
+
+  <!-- Teks Quote (Font Serif Italic) -->
+  <text x="56" y="48" class="quote-text">
+    “Crafting scalable apps across <tspan class="quote-highlight">web, mobile, and multi-database architectures</tspan>—
+  </text>
+  <text x="56" y="73" class="quote-text">
+    merging modern code with <tspan class="quote-highlight">AI innovation</tspan>, <tspan class="quote-highlight">creative design</tspan>, and <tspan class="quote-highlight">visual storytelling</tspan>.”
+  </text>
+
+  <!-- Signature -->
+  <text x="56" y="104" class="quote-author">- Me</text>
+</svg>
