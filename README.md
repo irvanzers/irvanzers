@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 <div align="center">
   <h1>🏔️ irvanzers</h1>
   <p><b>Fullstack Developer / AI Engineer / Designer / Video Editor</b></p>
-  <img src="https://komarev.com" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=irvanzers&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
 ---
