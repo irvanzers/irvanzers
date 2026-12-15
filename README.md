@@ -80,6 +80,10 @@ Here are some ideas to get you started:
 <img src="./assets/intro-quote.svg" alt="About irvanzers" width="100%" />
 
 <div align="center">
+  <img src="https://vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
+</div>
+
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=irvanzers&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
