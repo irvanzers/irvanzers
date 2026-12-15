@@ -1,15 +1,15 @@
 <svg width="800" height="8" viewBox="0 0 800 8" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Gradien Warna Acak / Dinamis -->
+    <!-- Gradien Warna Acak / Dinamis (30% Lebih Lambat) -->
     <linearGradient id="randomGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FF1744">
-        <animate attributeName="stop-color" values="#FF1744;#00E676;#00B0FF;#D500F9;#FFEA00;#FF1744" dur="6s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#FF1744;#00E676;#00B0FF;#D500F9;#FFEA00;#FF1744" dur="7.8s" repeatCount="indefinite" />
       </stop>
       <stop offset="50%" stop-color="#00E5FF">
-        <animate attributeName="stop-color" values="#00E5FF;#FF9100;#76FF03;#F50057;#2979FF;#00E5FF" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#00E5FF;#FF9100;#76FF03;#F50057;#2979FF;#00E5FF" dur="5.2s" repeatCount="indefinite" />
       </stop>
       <stop offset="100%" stop-color="#D500F9">
-        <animate attributeName="stop-color" values="#D500F9;#FFEA00;#FF1744;#00E676;#00B0FF;#D500F9" dur="5s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#D500F9;#FFEA00;#FF1744;#00E676;#00B0FF;#D500F9" dur="6.5s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
   </defs>
