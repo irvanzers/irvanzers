@@ -14,6 +14,10 @@ Here are some ideas to get you started:
 -->
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=irvanzers&fontSize=70&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Editor&descAlignY=58" width="100%" />
+</div>
+
+<div align="center">
   <h1>🏔️ irvanzers</h1>
   <p><b>Fullstack Developer / AI Engineer / Designer / Video Editor</b></p>
   <img src="https://komarev.com/ghpvc/?username=irvanzers&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
