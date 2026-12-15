@@ -57,35 +57,53 @@
       41%, 100% { transform: translateX(-50px); }
     }
 
-    /* Animasi Awan Beragam Kecepatan */
+    /* Pergerakan Awan Beragam (Kecepatan berbeda + efek mengambang naik-turun) */
+    
+    /* Awan 1: Lambat + mengambang pelan (jauh di latar belakang) */
     .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
     @keyframes cloudMove1 {
-      0% { transform: translateX(780px); }
-      41%, 100% { transform: translateX(-160px); }
+      0% { transform: translate(760px, 0px); }
+      20% { transform: translate(580px, -4px); }
+      41%, 100% { transform: translate(400px, 0px); }
     }
 
+    /* Awan 2: Cepat + mendatar (dekat di latar depan) */
     .cloud-2 { animation: cloudMove2 8.5s infinite linear; }
     @keyframes cloudMove2 {
-      0% { transform: translateX(560px); }
-      41%, 100% { transform: translateX(-220px); }
+      0% { transform: translate(840px, 0px); }
+      41%, 100% { transform: translate(-180px, 0px); }
     }
 
-    .cloud-3 { animation: cloudMove3 8.5s infinite linear; }
+    /* Awan 3: Kecepatan sedang + bergelombang ringan */
+    .cloud-3 { animation: cloudMove3 8.5s infinite ease-in-out; }
     @keyframes cloudMove3 {
-      0% { transform: translateX(920px); }
-      41%, 100% { transform: translateX(-120px); }
+      0% { transform: translate(540px, 0px); }
+      15% { transform: translate(310px, 5px); }
+      30% { transform: translate(80px, -4px); }
+      41%, 100% { transform: translate(-120px, 0px); }
     }
 
+    /* Awan 4: Sangat cepat + melesat dari tengah ke kiri */
     .cloud-4 { animation: cloudMove4 8.5s infinite linear; }
     @keyframes cloudMove4 {
-      0% { transform: translateX(340px); }
-      41%, 100% { transform: translateX(-260px); }
+      0% { transform: translate(620px, 0px); }
+      41%, 100% { transform: translate(-320px, 0px); }
     }
 
+    /* Awan 5: Super lambat di ketinggian (hampir diam tertiup angin sepoi) */
     .cloud-5 { animation: cloudMove5 8.5s infinite linear; }
     @keyframes cloudMove5 {
-      0% { transform: translateX(150px); }
-      41%, 100% { transform: translateX(-340px); }
+      0% { transform: translate(260px, 0px); }
+      20% { transform: translate(190px, -3px); }
+      41%, 100% { transform: translate(120px, 0px); }
+    }
+
+    /* Awan 6: Kecepatan sedang-cepat masuk belakangan */
+    .cloud-6 { animation: cloudMove6 8.5s infinite linear; }
+    @keyframes cloudMove6 {
+      0% { transform: translate(980px, 0px); }
+      20% { transform: translate(560px, 4px); }
+      41%, 100% { transform: translate(140px, 0px); }
     }
   </style>
 
@@ -94,85 +112,71 @@
 
   <!-- Teks 8-Bit Pixel Art (Padding Kiri/Kanan 15% = 120px, Atas/Bawah 15% = 22.5px) -->
   <g class="win-pixel-text" transform="translate(120, 22.5) scale(6.83, 17.5)">
-    <!-- Y -->
     <path d="M0,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <!-- E -->
     <path d="M4,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <!-- A -->
     <path d="M8,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M9,1 v1 h1 v-1 z"/>
-    <!-- H -->
     <path d="M12,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <!-- A -->
     <path d="M16,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M17,1 v1 h1 v-1 z"/>
-    <!-- H -->
     <path d="M20,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <!-- A -->
     <path d="M24,1 h1 v-1 h1 v1 h1 v4 h-1 v-2 h-1 v2 h-1 z M25,1 v1 h1 v-1 z"/>
-    <!-- , -->
     <path d="M28,4 h1 v2 h-1 z"/>
 
-    <!-- Y -->
     <path d="M32,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <!-- O -->
     <path d="M36,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M37,1 v3 h1 v-3 z"/>
-    <!-- U -->
     <path d="M40,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
 
-    <!-- F -->
     <path d="M46,0 h3 v1 h-2 v1 h2 v1 h-2 v2 h-1 z"/>
-    <!-- O -->
     <path d="M50,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M51,1 v3 h1 v-3 z"/>
-    <!-- U -->
     <path d="M54,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
-    <!-- N -->
     <path d="M58,0 h1 v1 h1 v1 h1 v-2 h1 v5 h-1 v-2 h-1 v-1 h-1 v3 h-1 z"/>
-    <!-- D -->
     <path d="M63,0 h2 v1 h1 v3 h-1 v1 h-2 z M64,1 v3 h1 v-3 z"/>
 
-    <!-- M -->
     <path d="M69,0 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v5 h-1 v-3 h-1 v1 h-1 v-1 h-1 v3 h-1 z"/>
-    <!-- E -->
     <path d="M75,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <!-- ! -->
     <path d="M79,0 h1 v3 h-1 z M79,4 h1 v1 h-1 z"/>
-    <!-- ! -->
     <path d="M81,0 h1 v3 h-1 z M81,4 h1 v1 h-1 z"/>
   </g>
 
-  <!-- Grup Dunia Game (Semua elemen di dalam sini ikut hilang saat teks muncul) -->
+  <!-- Grup Dunia Game -->
   <g class="game-scene">
     <text x="640" y="28" class="score">HI 00999  00420</text>
 
-    <!-- Awan 1: Pixel Besar Bertingkat -->
+    <!-- Awan 1: Pixel Besar Bertingkat (Lambat + Mengambang) -->
     <g class="cloud-1" fill="#9e9e9e" opacity="0.45">
       <rect x="0" y="34" width="64" height="8"/>
       <rect x="8" y="26" width="44" height="8"/>
       <rect x="18" y="18" width="22" height="8"/>
     </g>
 
-    <!-- Awan 2: Pixel Panjang Tipis -->
+    <!-- Awan 2: Pixel Panjang Tipis (Cepat Mendatar) -->
     <g class="cloud-2" fill="#9e9e9e" opacity="0.35">
-      <rect x="0" y="52" width="76" height="6"/>
-      <rect x="14" y="46" width="46" height="6"/>
+      <rect x="0" y="54" width="76" height="6"/>
+      <rect x="14" y="48" width="46" height="6"/>
     </g>
 
-    <!-- Awan 3: Pixel Kecil Gembul -->
+    <!-- Awan 3: Pixel Kecil Gembul (Sedang + Bergelombang) -->
     <g class="cloud-3" fill="#9e9e9e" opacity="0.5">
       <rect x="0" y="24" width="32" height="8"/>
       <rect x="6" y="18" width="18" height="6"/>
     </g>
 
-    <!-- Awan 4: Pixel Kembar -->
+    <!-- Awan 4: Pixel Kembar (Sangat Cepat Melesat) -->
     <g class="cloud-4" fill="#9e9e9e" opacity="0.4">
       <rect x="0" y="44" width="54" height="8"/>
       <rect x="6" y="38" width="16" height="6"/>
       <rect x="28" y="36" width="20" height="8"/>
     </g>
 
-    <!-- Awan 5: Pixel Mini Tinggi -->
+    <!-- Awan 5: Pixel Mini Tinggi (Super Lambat di Ketinggian) -->
     <g class="cloud-5" fill="#9e9e9e" opacity="0.3">
       <rect x="0" y="16" width="28" height="6"/>
       <rect x="6" y="12" width="14" height="4"/>
+    </g>
+
+    <!-- Awan 6: Pixel Sedang Bertingkat (Susulan dari Kanan) -->
+    <g class="cloud-6" fill="#9e9e9e" opacity="0.38">
+      <rect x="0" y="32" width="48" height="6"/>
+      <rect x="8" y="26" width="30" height="6"/>
     </g>
 
     <!-- Garis Tanah -->
