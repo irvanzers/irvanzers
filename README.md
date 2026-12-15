@@ -73,7 +73,7 @@ Here are some ideas to get you started:
 
 ![Runner Game](./assets/runner-vanz.svg)
 
-<img src="./runner-vanz.svg" alt="Runner Game" width="100%" />
+<img src="./assets/runner-vanz.svg" alt="Runner Game" width="100%" />
 
 <img src="./assets/divider.svg" width="100%" />
 
