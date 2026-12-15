@@ -80,7 +80,7 @@ Here are some ideas to get you started:
 <img src="./assets/intro-quote.svg" alt="About irvanzers" width="100%" />
 
 <div align="center">
-  <img src="https://vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
+  <img src="https://capcule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
 </div>
 
 <div align="center">
