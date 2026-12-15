@@ -14,54 +14,48 @@ Here are some ideas to get you started:
 -->
 
 <div align="center">
-  <!-- Banner Header dengan Judul & Subtitle -->
-  <img src="https://vercel.app" width="100%" alt="irvanzers banner" />
-
-  <!-- Total Profile Views -->
-  <p align="center">
-    <img src="https://komarev.com" alt="Total Profile Views" />
-  </p>
+  <h1>🏔️ irvanzers</h1>
+  <p><b>Fullstack Developer / AI Engineer / Designer / Video Editor</b></p>
 </div>
 
 ---
 
-### 🚀 Tech Stack & Tools
-
-#### 💻 Languages
+### 💻 Languages
 <p>
-  <img src="https://skillicons.dev" alt="Languages" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="JavaScript" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="PHP" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="Python" />
 </p>
 
-#### ⚙️ Frameworks
+### ⚙️ Frameworks
 <p>
-  <img src="https://shields.io" alt="CodeIgniter" />
-  <img src="https://shields.io" alt="Laravel" />
-  <img src="https://shields.io" alt="NestJS" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="CodeIgniter" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="Laravel" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="NestJS" />
 </p>
 
-#### 🗄️ Databases
+### 🗄️ Databases
 <p>
-  <img src="https://shields.io" alt="MySQL" />
-  <img src="https://shields.io" alt="Oracle Integrated" />
-  <img src="https://shields.io" alt="PostgreSQL" />
-  <img src="https://shields.io" alt="MariaDB" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="MySQL" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="Oracle" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="PostgreSQL" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="MariaDB" />
 </p>
 
-#### 🎨 Design & Video Editing
+### 🎨 Design & Video Editing
 <p>
-  <img src="https://skillicons.dev" alt="Adobe Creative Cloud" />
-  <br />
-  <img src="https://shields.io" alt="Photoshop" />
-  <img src="https://shields.io" alt="Illustrator" />
-  <img src="https://shields.io" alt="Premiere Pro" />
-  <img src="https://shields.io" alt="After Effects" />
-  <img src="https://shields.io" alt="CapCut" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="Photoshop" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="Illustrator" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="Premiere Pro" />
+  <img src="https://githubusercontent.com" width="40" height="40" alt="After Effects" />
+  <b>• CapCut</b>
 </p>
 
-#### 🤖 AI & Tools
-<p>
-  <img src="https://shields.io" alt="Claude" />
-  <img src="https://shields.io" alt="Gemini" />
-  <img src="https://shields.io" alt="ChatGPT" />
-  <img src="https://shields.io" alt="Hugging Face" />
-</p>
+### 🤖 AI & Tools
+<ul>
+  <li><b>Claude</b></li>
+  <li><b>Gemini</b></li>
+  <li><b>ChatGPT</b></li>
+  <li><b>Hugging Face</b></li>
+</ul>
+
