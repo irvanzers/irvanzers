@@ -1,7 +1,18 @@
 <svg width="800" height="150" viewBox="0 0 800 150" xmlns="http://www.w3.org/2000/svg">
   <style>
     .ground { stroke: #535353; stroke-width: 2; }
-    .score { font-family: monospace; font-size: 16px; fill: #535353; font-weight: bold; }
+    
+    /* Font Pixel Programmer Bold */
+    .pixel-font {
+      font-family: 'Courier New', Courier, 'Lucida Console', Monaco, monospace;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .score {
+      font-size: 16px;
+      fill: #535353;
+    }
     
     /* Seluruh Elemen Game (Menghilang saat teks muncul di 41% - 99%) */
     .game-scene {
@@ -13,11 +24,9 @@
       100% { opacity: 1; }
     }
 
-    /* Teks Kemenangan Full Selayar selama ~5 detik (41% - 99% dari 8.5s) */
+    /* Teks Kemenangan Pixel Bold Full Selayar selama ~5 detik */
     .win-text {
-      font-family: monospace;
-      font-size: 52px;
-      font-weight: 900;
+      font-size: 46px;
       text-anchor: middle;
       dominant-baseline: middle;
       opacity: 0;
@@ -38,7 +47,7 @@
       100% { opacity: 0; }
     }
 
-    /* Animasi Dino Melompat (Sinkron pada ~35% dari total 8.5s) */
+    /* Animasi Dino Melompat */
     .runner {
       animation: jump 8.5s infinite ease-in-out;
     }
@@ -47,7 +56,7 @@
       35% { transform: translateY(-55px); }
     }
 
-    /* Animasi Kaktus Bergerak (Selesai melintas tepat di 41%) */
+    /* Animasi Kaktus Bergerak */
     .obstacle {
       animation: moveLeft 8.5s infinite linear;
     }
@@ -56,31 +65,79 @@
       41%, 100% { transform: translateX(-50px); }
     }
 
-    /* Animasi Awan */
-    .cloud {
-      animation: cloudMove 8.5s infinite linear;
+    /* Animasi Awan Beragam Kecepatan (Parallax) */
+    .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
+    @keyframes cloudMove1 {
+      0% { transform: translateX(820px); }
+      41%, 100% { transform: translateX(-120px); }
     }
-    @keyframes cloudMove {
-      0% { transform: translateX(850px); }
+
+    .cloud-2 { animation: cloudMove2 8.5s infinite linear; }
+    @keyframes cloudMove2 {
+      0% { transform: translateX(520px); }
+      41%, 100% { transform: translateX(-150px); }
+    }
+
+    .cloud-3 { animation: cloudMove3 8.5s infinite linear; }
+    @keyframes cloudMove3 {
+      0% { transform: translateX(980px); }
+      41%, 100% { transform: translateX(-80px); }
+    }
+
+    .cloud-4 { animation: cloudMove4 8.5s infinite linear; }
+    @keyframes cloudMove4 {
+      0% { transform: translateX(300px); }
       41%, 100% { transform: translateX(-100px); }
+    }
+
+    .cloud-5 { animation: cloudMove5 8.5s infinite linear; }
+    @keyframes cloudMove5 {
+      0% { transform: translateX(680px); }
+      41%, 100% { transform: translateX(-120px); }
     }
   </style>
 
   <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Teks Full Selayar Berkelap-Kelip Warna-Warni -->
-  <text x="400" y="80" textLength="760" lengthAdjust="spacingAndGlyphs" class="win-text">YEAHAHA, YOU FOUND ME!!</text>
+  <!-- Teks Full Selayar Berkelap-Kelip Warna-Warni (Font Pixel Programmer Bold) -->
+  <text x="400" y="80" textLength="760" lengthAdjust="spacingAndGlyphs" class="pixel-font win-text">&gt; YEAHAHA, YOU FOUND ME!!_</text>
 
-  <!-- Grup Dunia Game (Otomatis hilang saat teks muncul) -->
+  <!-- Grup Dunia Game -->
   <g class="game-scene">
     <!-- Skor -->
-    <text x="650" y="30" class="score">HI 00999  00420</text>
+    <text x="640" y="28" class="pixel-font score">HI 00999  00420</text>
 
-    <!-- Awan -->
-    <g class="cloud" fill="#9e9e9e" opacity="0.5">
-      <rect x="0" y="30" width="40" height="10" rx="5"/>
-      <rect x="10" y="24" width="20" height="10" rx="5"/>
+    <!-- Awan 1: Pixel Besar Bertingkat -->
+    <g class="cloud-1" fill="#9e9e9e" opacity="0.45">
+      <rect x="0" y="34" width="64" height="8"/>
+      <rect x="8" y="26" width="44" height="8"/>
+      <rect x="18" y="18" width="22" height="8"/>
+    </g>
+
+    <!-- Awan 2: Pixel Panjang Tipis -->
+    <g class="cloud-2" fill="#9e9e9e" opacity="0.35">
+      <rect x="0" y="52" width="76" height="6"/>
+      <rect x="14" y="46" width="46" height="6"/>
+    </g>
+
+    <!-- Awan 3: Pixel Kecil Gembul -->
+    <g class="cloud-3" fill="#9e9e9e" opacity="0.5">
+      <rect x="0" y="24" width="32" height="8"/>
+      <rect x="6" y="18" width="18" height="6"/>
+    </g>
+
+    <!-- Awan 4: Pixel Kembar -->
+    <g class="cloud-4" fill="#9e9e9e" opacity="0.4">
+      <rect x="0" y="44" width="54" height="8"/>
+      <rect x="6" y="38" width="16" height="6"/>
+      <rect x="28" y="36" width="20" height="8"/>
+    </g>
+
+    <!-- Awan 5: Pixel Mini Tinggi -->
+    <g class="cloud-5" fill="#9e9e9e" opacity="0.3">
+      <rect x="0" y="16" width="28" height="6"/>
+      <rect x="6" y="12" width="14" height="4"/>
     </g>
 
     <!-- Garis Tanah -->
