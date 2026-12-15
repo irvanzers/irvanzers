@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 
 <div align="center">
-  <!-- Banner Header dengan Teks & Subtitle -->
+  <!-- Banner Header dengan Judul & Subtitle -->
   <img src="https://vercel.app" width="100%" alt="irvanzers banner" />
 
   <!-- Total Profile Views -->
@@ -65,4 +65,3 @@ Here are some ideas to get you started:
   <img src="https://shields.io" alt="ChatGPT" />
   <img src="https://shields.io" alt="Hugging Face" />
 </p>
-
