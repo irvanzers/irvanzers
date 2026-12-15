@@ -1,15 +1,15 @@
 <svg width="800" height="150" viewBox="0 0 800 150" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .ground { stroke: #535353; stroke-width: 2; }
+    .ground { stroke: #78909C; stroke-width: 2; }
     
     .score {
       font-family: 'Courier New', Courier, monospace;
       font-weight: 900;
       font-size: 16px;
-      fill: #535353;
+      fill: #78909C;
     }
     
-    /* Seluruh Elemen Game (Dino, Kaktus, Awan, Tanah, Skor) menghilang saat teks muncul */
+    /* Seluruh Elemen Game menghilang saat teks kemenangan muncul */
     .game-scene {
       animation: hideGame 8.5s infinite linear;
     }
@@ -19,7 +19,7 @@
       100% { opacity: 1; }
     }
 
-    /* Teks Pixel 8-bit dengan Padding Kiri/Kanan 15% dan Atas/Bawah 23% */
+    /* Teks Pixel 8-bit: "HEEY, YOU FOUND ME !!" (Padding Kiri/Kanan 15%, Atas/Bawah 23%) */
     .win-pixel-text {
       opacity: 0;
       animation: showWinBlink 8.5s infinite linear;
@@ -39,173 +39,181 @@
       100% { opacity: 0; }
     }
 
-    /* Animasi Dino Melompat */
+    /* Animasi Astronot Melompat (Gravitasi Bulan sedikit melayang) */
     .runner {
       animation: jump 8.5s infinite ease-in-out;
     }
     @keyframes jump {
-      0%, 30%, 40%, 100% { transform: translateY(0px); }
-      35% { transform: translateY(-55px); }
+      0%, 28%, 41%, 100% { transform: translateY(0px); }
+      35% { transform: translateY(-58px); }
     }
 
-    /* Animasi Kaktus Bergerak */
+    /* Animasi Susunan Batu Bergerak */
     .obstacle {
       animation: moveLeft 8.5s infinite linear;
     }
     @keyframes moveLeft {
       0% { transform: translateX(820px); }
-      41%, 100% { transform: translateX(-50px); }
+      41%, 100% { transform: translateX(-110px); }
     }
 
-    /* Pergerakan Awan Beragam (Parallax + Efek Mengambang) */
-    .cloud-1 { animation: cloudMove1 8.5s infinite linear; }
-    @keyframes cloudMove1 {
-      0% { transform: translate(760px, 0px); }
-      20% { transform: translate(580px, -4px); }
-      41%, 100% { transform: translate(400px, 0px); }
+    /* Animasi Bintang Kerlap-Kelip (Twinkle) & Bergerak Pelan */
+    .star-group-1 {
+      animation: twinkle1 1.2s infinite alternate ease-in-out, starDrift1 8.5s infinite linear;
+    }
+    @keyframes twinkle1 {
+      0% { opacity: 0.15; }
+      100% { opacity: 1; }
+    }
+    @keyframes starDrift1 {
+      0% { transform: translateX(0px); }
+      41%, 100% { transform: translateX(-40px); }
     }
 
-    .cloud-2 { animation: cloudMove2 8.5s infinite linear; }
-    @keyframes cloudMove2 {
-      0% { transform: translate(840px, 0px); }
-      41%, 100% { transform: translate(-180px, 0px); }
+    .star-group-2 {
+      animation: twinkle2 0.9s infinite alternate ease-in-out, starDrift2 8.5s infinite linear;
+    }
+    @keyframes twinkle2 {
+      0% { opacity: 1; }
+      100% { opacity: 0.1; }
+    }
+    @keyframes starDrift2 {
+      0% { transform: translateX(0px); }
+      41%, 100% { transform: translateX(-70px); }
     }
 
-    .cloud-3 { animation: cloudMove3 8.5s infinite ease-in-out; }
-    @keyframes cloudMove3 {
-      0% { transform: translate(540px, 0px); }
-      15% { transform: translate(310px, 5px); }
-      30% { transform: translate(80px, -4px); }
-      41%, 100% { transform: translate(-120px, 0px); }
+    .star-group-3 {
+      animation: twinkle3 1.5s infinite alternate ease-in-out, starDrift3 8.5s infinite linear;
     }
-
-    .cloud-4 { animation: cloudMove4 8.5s infinite linear; }
-    @keyframes cloudMove4 {
-      0% { transform: translate(620px, 0px); }
-      41%, 100% { transform: translate(-320px, 0px); }
+    @keyframes twinkle3 {
+      0% { opacity: 0.2; }
+      100% { opacity: 0.95; }
     }
-
-    .cloud-5 { animation: cloudMove5 8.5s infinite linear; }
-    @keyframes cloudMove5 {
-      0% { transform: translate(260px, 0px); }
-      20% { transform: translate(190px, -3px); }
-      41%, 100% { transform: translate(120px, 0px); }
-    }
-
-    .cloud-6 { animation: cloudMove6 8.5s infinite linear; }
-    @keyframes cloudMove6 {
-      0% { transform: translate(980px, 0px); }
-      20% { transform: translate(560px, 4px); }
-      41%, 100% { transform: translate(140px, 0px); }
+    @keyframes starDrift3 {
+      0% { transform: translateX(0px); }
+      41%, 100% { transform: translateX(-25px); }
     }
   </style>
 
   <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Teks 8-Bit Pixel Art: "HEEY, YOU FOUND ME !!" (Padding Kiri/Kanan 15% = 120px, Atas/Bawah 23% = 34.5px) -->
+  <!-- Teks 8-Bit Pixel Art: "HEEY, YOU FOUND ME !!" -->
   <g class="win-pixel-text" transform="translate(120, 34.5) scale(7.89, 13.5)">
-    <!-- H -->
     <path d="M0,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
-    <!-- E -->
     <path d="M4,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <!-- E -->
     <path d="M8,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
-    <!-- Y -->
     <path d="M12,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <!-- , -->
     <path d="M16,4 h1 v2 h-1 z"/>
 
-    <!-- Y -->
     <path d="M20,0 h1 v2 h1 v-2 h1 v3 h-1 v2 h-1 v-2 h-1 z"/>
-    <!-- O -->
     <path d="M24,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M25,1 v3 h1 v-3 z"/>
-    <!-- U -->
     <path d="M28,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
 
-    <!-- F -->
     <path d="M34,0 h3 v1 h-2 v1 h2 v1 h-2 v2 h-1 z"/>
-    <!-- O -->
     <path d="M38,1 h1 v-1 h1 v1 h1 v3 h-1 v1 h-1 v-1 h-1 z M39,1 v3 h1 v-3 z"/>
-    <!-- U -->
     <path d="M42,0 h1 v4 h1 v-4 h1 v4 h-1 v1 h-1 v-1 h-1 z"/>
-    <!-- N -->
     <path d="M46,0 h1 v1 h1 v1 h1 v-2 h1 v5 h-1 v-2 h-1 v-1 h-1 v3 h-1 z"/>
-    <!-- D -->
     <path d="M51,0 h2 v1 h1 v3 h-1 v1 h-2 z M52,1 v3 h1 v-3 z"/>
 
-    <!-- M -->
     <path d="M57,0 h1 v1 h1 v1 h1 v-1 h1 v-1 h1 v5 h-1 v-3 h-1 v1 h-1 v-1 h-1 v3 h-1 z"/>
-    <!-- E -->
     <path d="M63,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
 
-    <!-- ! -->
     <path d="M68,0 h1 v3 h-1 z M68,4 h1 v1 h-1 z"/>
-    <!-- ! -->
     <path d="M70,0 h1 v3 h-1 z M70,4 h1 v1 h-1 z"/>
   </g>
 
-  <!-- Grup Dunia Game -->
+  <!-- Grup Dunia Luar Angkasa -->
   <g class="game-scene">
     <text x="640" y="28" class="score">HI 00999  00420</text>
 
-    <!-- Awan 1: Pixel Besar Bertingkat (Lambat + Mengambang) -->
-    <g class="cloud-1" fill="#9e9e9e" opacity="0.45">
-      <rect x="0" y="34" width="64" height="8"/>
-      <rect x="8" y="26" width="44" height="8"/>
-      <rect x="18" y="18" width="22" height="8"/>
+    <!-- Bintang Grup 1: Bintang Pixel Plus (+) Besar & Sedang -->
+    <g class="star-group-1">
+      <!-- Bintang Plus Emas -->
+      <path d="M140,22 h3 v-3 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 z" fill="#FFD54F"/>
+      <path d="M460,18 h3 v-3 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 z" fill="#FFF176"/>
+      <path d="M740,42 h2 v-2 h2 v2 h2 v2 h-2 v2 h-2 v-2 h-2 z" fill="#81D4FA"/>
+      <!-- Titik Bintang -->
+      <rect x="230" y="45" width="3" height="3" fill="#B0BEC5"/>
+      <rect x="590" y="38" width="3" height="3" fill="#FFD54F"/>
     </g>
 
-    <!-- Awan 2: Pixel Panjang Tipis (Cepat Mendatar) -->
-    <g class="cloud-2" fill="#9e9e9e" opacity="0.35">
-      <rect x="0" y="54" width="76" height="6"/>
-      <rect x="14" y="48" width="46" height="6"/>
+    <!-- Bintang Grup 2: Bintang Pixel Berkilau Biru Muda & Putih -->
+    <g class="star-group-2">
+      <path d="M310,25 h3 v-3 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 z" fill="#4FC3F7"/>
+      <path d="M620,20 h2 v-2 h2 v2 h2 v2 h-2 v2 h-2 v-2 h-2 z" fill="#FFD54F"/>
+      <rect x="90" y="32" width="3" height="3" fill="#81D4FA"/>
+      <rect x="390" y="50" width="4" height="4" fill="#FFF176"/>
+      <rect x="690" y="55" width="3" height="3" fill="#B0BEC5"/>
     </g>
 
-    <!-- Awan 3: Pixel Kecil Gembul (Sedang + Bergelombang) -->
-    <g class="cloud-3" fill="#9e9e9e" opacity="0.5">
-      <rect x="0" y="24" width="32" height="8"/>
-      <rect x="6" y="18" width="18" height="6"/>
+    <!-- Bintang Grup 3: Bintang Pixel Kecil Latar Jauh -->
+    <g class="star-group-3">
+      <rect x="180" y="16" width="3" height="3" fill="#90A4AE"/>
+      <rect x="275" y="38" width="2" height="2" fill="#FFD54F"/>
+      <rect x="430" y="34" width="3" height="3" fill="#81D4FA"/>
+      <rect x="525" y="15" width="2" height="2" fill="#90A4AE"/>
+      <rect x="780" y="25" width="3" height="3" fill="#FFF176"/>
     </g>
 
-    <!-- Awan 4: Pixel Kembar (Sangat Cepat Melesat) -->
-    <g class="cloud-4" fill="#9e9e9e" opacity="0.4">
-      <rect x="0" y="44" width="54" height="8"/>
-      <rect x="6" y="38" width="16" height="6"/>
-      <rect x="28" y="36" width="20" height="8"/>
-    </g>
-
-    <!-- Awan 5: Pixel Mini Tinggi (Super Lambat di Ketinggian) -->
-    <g class="cloud-5" fill="#9e9e9e" opacity="0.3">
-      <rect x="0" y="16" width="28" height="6"/>
-      <rect x="6" y="12" width="14" height="4"/>
-    </g>
-
-    <!-- Awan 6: Pixel Sedang Bertingkat (Susulan dari Kanan) -->
-    <g class="cloud-6" fill="#9e9e9e" opacity="0.38">
-      <rect x="0" y="32" width="48" height="6"/>
-      <rect x="8" y="26" width="30" height="6"/>
-    </g>
-
-    <!-- Garis Tanah -->
+    <!-- Permukaan Bulan & Kawah Kecil -->
     <line x1="0" y1="125" x2="800" y2="125" class="ground"/>
+    <rect x="160" y="128" width="14" height="3" fill="#90A4AE" opacity="0.6"/>
+    <rect x="340" y="129" width="22" height="3" fill="#90A4AE" opacity="0.5"/>
+    <rect x="530" y="127" width="10" height="3" fill="#90A4AE" opacity="0.6"/>
+    <rect x="710" y="129" width="18" height="3" fill="#90A4AE" opacity="0.5"/>
 
-    <!-- Karakter Dino -->
+    <!-- Karakter Astronot Pixel Art -->
     <g class="runner">
-      <rect x="75" y="75" width="22" height="16" fill="#4CAF50"/>
-      <rect x="90" y="79" width="4" height="4" fill="#ffffff"/>
-      <rect x="68" y="91" width="22" height="20" fill="#4CAF50"/>
-      <rect x="90" y="95" width="6" height="4" fill="#4CAF50"/>
-      <rect x="60" y="95" width="8" height="10" fill="#4CAF50"/>
-      <rect x="72" y="111" width="6" height="14" fill="#388E3C"/>
-      <rect x="82" y="111" width="6" height="14" fill="#388E3C"/>
+      <!-- Antena Helm -->
+      <rect x="78" y="66" width="2" height="6" fill="#90A4AE"/>
+      <rect x="77" y="64" width="4" height="3" fill="#FF5252"/>
+      <!-- Helm Putih -->
+      <rect x="73" y="72" width="20" height="17" fill="#ECEFF1"/>
+      <rect x="75" y="70" width="16" height="2" fill="#CFD8DC"/>
+      <!-- Visor Kaca Biru -->
+      <rect x="81" y="75" width="11" height="10" fill="#00B0FF"/>
+      <rect x="87" y="76" width="4" height="3" fill="#E1F5FE"/>
+      <!-- Ransel Oksigen (Jetpack) -->
+      <rect x="65" y="89" width="7" height="17" fill="#B0BEC5"/>
+      <rect x="66" y="91" width="4" height="4" fill="#FF5252"/>
+      <!-- Badan Baju Astronot -->
+      <rect x="72" y="89" width="20" height="21" fill="#ECEFF1"/>
+      <!-- Panel Dada -->
+      <rect x="82" y="93" width="7" height="7" fill="#CFD8DC"/>
+      <rect x="84" y="95" width="3" height="3" fill="#00E676"/>
+      <!-- Tangan -->
+      <rect x="92" y="93" width="5" height="9" fill="#CFD8DC"/>
+      <!-- Kaki & Sepatu Boot -->
+      <rect x="74" y="110" width="7" height="11" fill="#CFD8DC"/>
+      <rect x="83" y="110" width="7" height="11" fill="#CFD8DC"/>
+      <rect x="74" y="121" width="8" height="4" fill="#546E7A"/>
+      <rect x="83" y="121" width="8" height="4" fill="#546E7A"/>
     </g>
 
-    <!-- Rintangan Kaktus -->
+    <!-- Rintangan Susunan Batu: Batu Kecil & Sedang di Depan, Batu Utama Normal di Belakang -->
     <g class="obstacle">
-      <rect x="0" y="95" width="12" height="30" fill="#E53935"/>
-      <rect x="-6" y="102" width="6" height="12" fill="#E53935"/>
-      <rect x="12" y="100" width="6" height="12" fill="#E53935"/>
+      <!-- 1. Batu Kecil Paling Depan (x = -32) -->
+      <rect x="-32" y="119" width="8" height="6" fill="#78909C"/>
+      <rect x="-30" y="117" width="4" height="2" fill="#90A4AE"/>
+
+      <!-- 2. Batu Kecil Kedua (x = -20) -->
+      <rect x="-20" y="116" width="10" height="9" fill="#607D8B"/>
+      <rect x="-18" y="114" width="6" height="2" fill="#90A4AE"/>
+
+      <!-- 3. Batu Sedang/Besar di Depan Batu Utama (x = -7) -->
+      <rect x="-7" y="109" width="13" height="16" fill="#546E7A"/>
+      <rect x="-5" y="106" width="9" height="3" fill="#78909C"/>
+      <rect x="-4" y="112" width="3" height="3" fill="#37474F"/>
+
+      <!-- 4. Batu Utama Normal yang Dilompati (x = 8) -->
+      <rect x="8" y="97" width="22" height="28" fill="#455A64"/>
+      <rect x="11" y="93" width="16" height="4" fill="#607D8B"/>
+      <rect x="14" y="90" width="10" height="3" fill="#78909C"/>
+      <!-- Detail Kawah/Tekstur pada Batu Utama -->
+      <rect x="12" y="102" width="5" height="5" fill="#37474F"/>
+      <rect x="21" y="110" width="6" height="6" fill="#37474F"/>
+      <rect x="13" y="116" width="4" height="4" fill="#263238"/>
     </g>
   </g>
 </svg>
