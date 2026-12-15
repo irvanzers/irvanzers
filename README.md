@@ -17,12 +17,6 @@ Here are some ideas to get you started:
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=irvanzers&fontSize=70&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Editor&descAlignY=58" width="100%" />
 </div>
 
-<div align="center">
-  <h1>🏔️ irvanzers</h1>
-  <p><b>Fullstack Developer / AI Engineer / Designer / Video Editor</b></p>
-  <img src="https://komarev.com/ghpvc/?username=irvanzers&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</div>
-
 ---
 
 ### 💻 Languages
@@ -63,4 +57,10 @@ Here are some ideas to get you started:
   <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 </p>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=irvanzers&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</div>
 
