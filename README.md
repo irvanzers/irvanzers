@@ -17,6 +17,8 @@ Here are some ideas to get you started:
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=irvanzers&fontSize=70&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Editor&descAlignY=58" width="100%" />
 </div>
 
+<img src="./assets/intro-quote.svg" alt="About irvanzers" width="100%" />
+
 <img src="./assets/divider.svg" width="100%" />
 
 ### 💻 Languages
