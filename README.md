@@ -36,9 +36,10 @@ Here are some ideas to get you started:
 ### 🗄️ Databases
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Oracle_Integrated-F80000?style=for-the-badge" alt="Oracle Integrated" />
+  <img src="https://img.shields.io/badge/Oracle_Integrated-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Integrated" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
 </p>
 
 ### 🎨 Design & Video Editing
