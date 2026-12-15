@@ -9,58 +9,89 @@
       fill: #BC6C4D;
     }
     
-    /* Seluruh Elemen Game menghilang saat teks kemenangan muncul */
     .game-scene {
-      animation: hideGame 8.5s infinite linear;
+      animation: hideGame 11s infinite linear;
     }
     @keyframes hideGame {
-      0%, 40% { opacity: 1; }
-      41%, 99% { opacity: 0; }
+      0%, 54% { opacity: 1; }
+      55%, 99% { opacity: 0; }
       100% { opacity: 1; }
     }
 
-    /* Teks Pixel 8-bit: "HEEY, YOU FOUND ME !!" (Padding Kiri/Kanan 15%, Atas/Bawah 23%) */
+    .score-0 { animation: sc0 11s infinite steps(1); }
+    @keyframes sc0 {
+      0%, 100% { opacity: 1; }
+      13% { opacity: 0; }
+    }
+
+    .score-1 { opacity: 0; animation: sc1 11s infinite steps(1); }
+    @keyframes sc1 {
+      0%, 100% { opacity: 0; }
+      13% { opacity: 1; }
+      26% { opacity: 0; }
+    }
+
+    .score-2 { opacity: 0; animation: sc2 11s infinite steps(1); }
+    @keyframes sc2 {
+      0%, 100% { opacity: 0; }
+      26% { opacity: 1; }
+      38% { opacity: 0; }
+    }
+
+    .score-3 { opacity: 0; animation: sc3 11s infinite steps(1); }
+    @keyframes sc3 {
+      0%, 100% { opacity: 0; }
+      38% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .score-4 { opacity: 0; animation: sc4 11s infinite steps(1); }
+    @keyframes sc4 {
+      0%, 100% { opacity: 0; }
+      50% { opacity: 1; }
+      55% { opacity: 0; }
+    }
+
     .win-pixel-text {
       opacity: 0;
-      animation: showWinBlink 8.5s infinite linear;
+      animation: showWinBlink 11s infinite linear;
     }
 
     @keyframes showWinBlink {
-      0%, 40% { opacity: 0; }
-      41% { opacity: 1; fill: #FF1744; }
-      48% { opacity: 0.2; fill: #FFEA00; }
-      55% { opacity: 1; fill: #00E676; }
-      62% { opacity: 0.2; fill: #00B0FF; }
-      69% { opacity: 1; fill: #D500F9; }
-      76% { opacity: 0.2; fill: #FF9100; }
-      83% { opacity: 1; fill: #00E5FF; }
-      90% { opacity: 0.2; fill: #FF1744; }
-      96%, 99% { opacity: 1; fill: #76FF03; }
+      0%, 54% { opacity: 0; }
+      55% { opacity: 1; fill: #FF1744; }
+      61% { opacity: 0.2; fill: #FFEA00; }
+      67% { opacity: 1; fill: #00E676; }
+      73% { opacity: 0.2; fill: #00B0FF; }
+      79% { opacity: 1; fill: #D500F9; }
+      85% { opacity: 0.2; fill: #FF9100; }
+      91% { opacity: 1; fill: #00E5FF; }
+      95% { opacity: 0.2; fill: #FF1744; }
+      98%, 99% { opacity: 1; fill: #76FF03; }
       100% { opacity: 0; }
     }
 
-    /* Animasi Astronot Melompat 2 Kali */
     .runner {
-      animation: jump 8.5s infinite ease-in-out;
+      animation: jump4x 11s infinite ease-in-out;
     }
-    @keyframes jump {
-      0%, 11%, 23%, 27%, 40%, 100% { transform: translateY(0px); }
-      17% { transform: translateY(-48px); }
-      34% { transform: translateY(-58px); }
+    @keyframes jump4x {
+      0%, 6%, 16%, 19%, 29%, 31%, 41%, 53.5%, 100% { transform: translateY(0px); }
+      11% { transform: translateY(-48px); }
+      24% { transform: translateY(-52px); }
+      36% { transform: translateY(-50px); }
+      47.5% { transform: translateY(-64px); }
     }
 
-    /* Animasi Seluruh Lintasan Pecahan Batu Mars Bergerak */
     .obstacle {
-      animation: moveLeft 8.5s infinite linear;
+      animation: moveLeft 11s infinite linear;
     }
     @keyframes moveLeft {
-      0% { transform: translateX(850px); }
-      41%, 100% { transform: translateX(-120px); }
+      0% { transform: translateX(1060px); }
+      55%, 100% { transform: translateX(-80px); }
     }
 
-    /* Animasi Bintang Kerlap-Kelip (Twinkle) dan Bergerak Pelan */
     .star-group-1 {
-      animation: twinkle1 1.2s infinite alternate ease-in-out, starDrift1 8.5s infinite linear;
+      animation: twinkle1 1.2s infinite alternate ease-in-out, starDrift1 11s infinite linear;
     }
     @keyframes twinkle1 {
       0% { opacity: 0.15; }
@@ -68,11 +99,11 @@
     }
     @keyframes starDrift1 {
       0% { transform: translateX(0px); }
-      41%, 100% { transform: translateX(-40px); }
+      55%, 100% { transform: translateX(-45px); }
     }
 
     .star-group-2 {
-      animation: twinkle2 0.9s infinite alternate ease-in-out, starDrift2 8.5s infinite linear;
+      animation: twinkle2 0.9s infinite alternate ease-in-out, starDrift2 11s infinite linear;
     }
     @keyframes twinkle2 {
       0% { opacity: 1; }
@@ -80,11 +111,11 @@
     }
     @keyframes starDrift2 {
       0% { transform: translateX(0px); }
-      41%, 100% { transform: translateX(-70px); }
+      55%, 100% { transform: translateX(-75px); }
     }
 
     .star-group-3 {
-      animation: twinkle3 1.5s infinite alternate ease-in-out, starDrift3 8.5s infinite linear;
+      animation: twinkle3 1.5s infinite alternate ease-in-out, starDrift3 11s infinite linear;
     }
     @keyframes twinkle3 {
       0% { opacity: 0.2; }
@@ -92,14 +123,12 @@
     }
     @keyframes starDrift3 {
       0% { transform: translateX(0px); }
-      41%, 100% { transform: translateX(-25px); }
+      55%, 100% { transform: translateX(-30px); }
     }
   </style>
 
-  <!-- Background Transparan -->
   <rect width="800" height="150" fill="none"/>
 
-  <!-- Teks 8-Bit Pixel Art: "HEEY, YOU FOUND ME !!" -->
   <g class="win-pixel-text" transform="translate(120, 34.5) scale(7.89, 13.5)">
     <path d="M0,0 h1 v2 h1 v-2 h1 v5 h-1 v-2 h-1 v2 h-1 z"/>
     <path d="M4,0 h3 v1 h-2 v1 h2 v1 h-2 v1 h2 v1 h-3 z"/>
@@ -124,11 +153,13 @@
     <path d="M70,0 h1 v3 h-1 z M70,4 h1 v1 h-1 z"/>
   </g>
 
-  <!-- Grup Dunia Planet Mars -->
   <g class="game-scene">
-    <text x="640" y="28" class="score">HI 00999  00420</text>
+    <text x="640" y="28" class="score score-0">HI 00650  00000</text>
+    <text x="640" y="28" class="score score-1">HI 00650  00100</text>
+    <text x="640" y="28" class="score score-2">HI 00650  00250</text>
+    <text x="640" y="28" class="score score-3">HI 00650  00420</text>
+    <text x="640" y="28" class="score score-4">HI 00650  00650</text>
 
-    <!-- Bintang Grup 1 -->
     <g class="star-group-1">
       <path d="M140,22 h3 v-3 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 z" fill="#FFD54F"/>
       <path d="M460,18 h3 v-3 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 z" fill="#FFF176"/>
@@ -137,7 +168,6 @@
       <rect x="590" y="38" width="3" height="3" fill="#FFD54F"/>
     </g>
 
-    <!-- Bintang Grup 2 -->
     <g class="star-group-2">
       <path d="M310,25 h3 v-3 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 z" fill="#4FC3F7"/>
       <path d="M620,20 h2 v-2 h2 v2 h2 v2 h-2 v2 h-2 v-2 h-2 z" fill="#FFD54F"/>
@@ -146,7 +176,6 @@
       <rect x="690" y="55" width="3" height="3" fill="#B0BEC5"/>
     </g>
 
-    <!-- Bintang Grup 3 -->
     <g class="star-group-3">
       <rect x="180" y="16" width="3" height="3" fill="#90A4AE"/>
       <rect x="275" y="38" width="2" height="2" fill="#FFD54F"/>
@@ -155,14 +184,8 @@
       <rect x="780" y="25" width="3" height="3" fill="#FFF176"/>
     </g>
 
-    <!-- Permukaan Planet Mars dan Kawah Cokelat -->
     <line x1="0" y1="125" x2="800" y2="125" class="ground"/>
-    <rect x="160" y="128" width="14" height="3" fill="#8D4931" opacity="0.65"/>
-    <rect x="340" y="129" width="22" height="3" fill="#6D3522" opacity="0.55"/>
-    <rect x="530" y="127" width="10" height="3" fill="#8D4931" opacity="0.65"/>
-    <rect x="710" y="129" width="18" height="3" fill="#6D3522" opacity="0.55"/>
 
-    <!-- Karakter Astronot Pixel Art -->
     <g class="runner">
       <rect x="78" y="66" width="2" height="6" fill="#90A4AE"/>
       <rect x="77" y="64" width="4" height="3" fill="#FF5252"/>
@@ -182,41 +205,34 @@
       <rect x="83" y="121" width="8" height="4" fill="#546E7A"/>
     </g>
 
-    <!-- Lintasan Pecahan Batu Cokelat Mars -->
     <g class="obstacle">
-      <!-- KELOMPOK 1: Pecahan Batu di Depan Lintasan (Dilompati pertama) -->
-      <!-- Serpihan batu runcing paling depan -->
-      <path d="M-438,125 v-3 h2 v-2 h2 v2 h2 v3 z" fill="#A15C43"/>
-      <!-- Pecahan batu kecil miring -->
-      <path d="M-426,125 v-5 h3 v-3 h3 v2 h3 v6 z" fill="#8D4931"/>
-      <rect x="-423" y="118" width="2" height="2" fill="#C47A5E"/>
-      <!-- Pecahan batu sedang tajam bergerigi -->
-      <path d="M-412,125 v-10 h3 v-4 h3 v-3 h4 v4 h3 v5 h2 v8 z" fill="#7A3B26"/>
-      <path d="M-409,111 h3 v-3 h3 v4 h-3 v3 h-3 z" fill="#B5694D"/>
-      <rect x="-407" y="117" width="3" height="4" fill="#4E2214"/>
-      <!-- Serpihan pecahan kecil di belakang kelompok 1 -->
-      <path d="M-392,125 v-4 h2 v-3 h3 v3 h2 v4 z" fill="#965138"/>
+      <path d="M-768,125 v-3 h2 v-2 h2 v2 h2 v3 z" fill="#A15C43"/>
+      <path d="M-756,125 v-5 h3 v-3 h3 v2 h3 v6 z" fill="#8D4931"/>
+      <rect x="-753" y="118" width="2" height="2" fill="#C47A5E"/>
+      <path d="M-742,125 v-10 h3 v-4 h3 v-3 h4 v4 h3 v5 h2 v8 z" fill="#7A3B26"/>
+      <path d="M-739,111 h3 v-3 h3 v4 h-3 v3 h-3 z" fill="#B5694D"/>
+      <rect x="-737" y="117" width="3" height="4" fill="#4E2214"/>
 
-      <!-- SERPIHAN PECAHAN BATU KECIL DI TENGAH LINTASAN -->
-      <path d="M-246,125 v-3 h3 v-2 h2 v5 z" fill="#A15C43"/>
-      <path d="M-236,125 v-6 h3 v-2 h4 v3 h2 v5 z" fill="#7A3B26"/>
-      <rect x="-233" y="118" width="2" height="2" fill="#C47A5E"/>
-      <path d="M-222,125 v-4 h2 v-2 h3 v6 z" fill="#8D4931"/>
+      <path d="M-512,125 v-4 h2 v-2 h3 v6 z" fill="#965138"/>
+      <path d="M-500,125 v-12 h3 v-5 h4 v-3 h4 v4 h3 v6 h2 v10 z" fill="#6E331F"/>
+      <path d="M-497,108 h4 v-3 h4 v4 h-3 v4 h-5 z" fill="#B5694D"/>
+      <rect x="-493" y="115" width="4" height="4" fill="#4A1F11"/>
+      <path d="M-480,125 v-6 h3 v-2 h3 v3 h2 v5 z" fill="#8D4931"/>
 
-      <!-- KELOMPOK 2: PECAHAN BATU UTAMA (Dilompati kedua) -->
-      <!-- Serpihan pecahan kecil di depan batu utama -->
+      <path d="M-265,125 v-3 h3 v-2 h2 v5 z" fill="#A15C43"/>
+      <path d="M-254,125 v-7 h3 v-3 h4 v2 h3 v8 z" fill="#8D4931"/>
+      <rect x="-251" y="116" width="2" height="2" fill="#C47A5E"/>
+      <path d="M-240,125 v-11 h3 v-4 h4 v-2 h4 v3 h3 v6 h2 v8 z" fill="#7A3B26"/>
+      <path d="M-237,110 h4 v-2 h4 v3 h-3 v4 h-5 z" fill="#B5694D"/>
+
       <path d="M-28,125 v-4 h3 v-2 h3 v6 z" fill="#965138"/>
-      <!-- Pecahan batu sedang runcing pengiring -->
       <path d="M-18,125 v-8 h3 v-3 h4 v2 h3 v4 h2 v5 z" fill="#8D4931"/>
       <rect x="-15" y="115" width="3" height="2" fill="#C47A5E"/>
       <rect x="-13" y="119" width="2" height="3" fill="#4E2214"/>
 
-      <!-- Pecahan Batu Besar Utama (Bentuk bongkahan patah bergerigi khas Mars) -->
       <path d="M-1,125 v-18 h3 v-6 h4 v-5 h4 v-4 h5 v4 h4 v6 h3 v8 h2 v15 z" fill="#6E331F"/>
-      <!-- Sisi terang pecahan batu (Highlight cokelat kemerahan) -->
       <path d="M3,101 h4 v-5 h4 v-4 h4 v4 h-3 v5 h-4 v4 h-5 z" fill="#B5694D"/>
       <rect x="2" y="107" width="3" height="7" fill="#965138"/>
-      <!-- Retakan dan bayangan gelap pecahan batu -->
       <path d="M12,102 h3 v5 h3 v6 h-4 v-5 h-2 z" fill="#4A1F11"/>
       <rect x="6" y="113" width="4" height="5" fill="#4A1F11"/>
       <rect x="15" y="117" width="5" height="4" fill="#3B170C"/>
